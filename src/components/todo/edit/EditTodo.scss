@@ -1,0 +1,24 @@
+.edit {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+  input {
+    padding: 7px 4px;
+    font-size: 16px;
+    border-radius: 14px 0 0 14px;
+    outline: rgb(224, 188, 188);
+    border: 2px solid rgb(180, 175, 175);
+  }
+  button {
+    cursor: pointer;
+    border-radius: 0 15px 15px 0;
+    border: none;
+    font-size: 30px;
+    background: transparent;
+    
+    svg {
+      color: green;
+    }
+  }
+}

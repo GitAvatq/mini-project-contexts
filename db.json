@@ -1,0 +1,59 @@
+{
+  "todos": [
+    {
+      "id": "dd4a",
+      "task": "rerreerrwkokok",
+      "completed": false
+    },
+    {
+      "id": "c556",
+      "task": "efdfdfsfd",
+      "completed": true
+    },
+    {
+      "id": "0169",
+      "task": "dsd",
+      "completed": true
+    },
+    {
+      "id": "1b94",
+      "task": "http://localhost:5173/pizza",
+      "completed": true
+    },
+    {
+      "id": "22e0",
+      "task": "sad",
+      "completed": false
+    }
+  ],
+  "pizza": [
+    {
+      "id": "5",
+      "name": "Peperoni",
+      "description": "Pepperoni is an American variety of spicy salami made from cured pork and beef seasoned with paprika and chili peppers Before cooking, pepperoni is characteristically soft, slightly smoky, and bright red. Sliced pepperoni is one of the most popular pizza toppings in American pizzerias",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/Pepperoni_Pizza_%2829204589095%29.jpg/330px-Pepperoni_Pizza_%2829204589095%29.jpg",
+      "price": "2225"
+    },
+    {
+      "id": "6",
+      "name": "PeperoniERER",
+      "description": "Pepperoni is an American variety of spicy salami made from cured pork and beef seasoned with paprika and chili peppers Before cooking, pepperoni is characteristically soft, slightly smoky, and bright red. Sliced pepperoni is one of the most popular pizza toppings in American pizzerias",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/Pepperoni_Pizza_%2829204589095%29.jpg/330px-Pepperoni_Pizza_%2829204589095%29.jpg",
+      "price": 222
+    },
+    {
+      "id": "8",
+      "name": "Peperoni",
+      "description": "Pepperoni is an American variety of spicy salami made from cured pork and beef seasoned with paprika and chili peppers Before cooking, pepperoni is characteristically soft, slightly smoky, and bright red. Sliced pepperoni is one of the most popular pizza toppings in American pizzerias",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/Pepperoni_Pizza_%2829204589095%29.jpg/330px-Pepperoni_Pizza_%2829204589095%29.jpg",
+      "price": 222
+    },
+    {
+      "id": 1752217707266,
+      "name": "",
+      "description": "",
+      "price": 0,
+      "image": ""
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+.todo-li {
+  list-style: none;
+  border: 1px solid rgb(166, 165, 165);
+  padding: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  &__btns {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+  }
+  &__remove-btn {
+    cursor: pointer;
+    background: transparent;
+    border: none;
+    color: red;
+    font-size: 23px;
+  }
+  &__edit-btn {
+    cursor: pointer;
+    background: transparent;
+    color: greenyellow;
+    border: none;
+    font-size: 23px;
+  }
+  &__check-btn {
+    cursor: pointer;
+    background: transparent;
+    color: green;
+    font-size: 23px;
+    border: none;
+  }
+}

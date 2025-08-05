@@ -1,0 +1,30 @@
+.add {
+  margin: 30px 0 30px 0;
+  h1 {
+    font-weight: 300;
+    font-size: 30px;
+    color: rgb(161, 147, 130);
+  }
+  input {
+    margin-top: 30px;
+    width: 100%;
+    outline-color: rgb(224, 206, 206);
+    border: 1px solid rgb(232, 189, 189);
+    border-radius: 15px 15px 0 0;
+    padding: 10px 10px;
+    font-size: 20px;
+  }
+  button {
+    width: 100%;
+    border: 1px solid rgb(133, 122, 122);
+    padding: 7px 3px;
+    border-radius: 0 0 15px 15px;
+    cursor: pointer;
+    background-color: rgb(248, 172, 139);
+    color: #fff;
+    &:hover {
+        transition: .3s;
+        background-color: rgb(205, 115, 115);
+    }
+  }
+}
